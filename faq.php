@@ -3,121 +3,124 @@
    Group Number: Group 7
    Group Members: S24810493 WONG Lai Man (Max), YULIN LIAO, JIEYI WANG (s2553127)
    Date: 2026-11-20
-   Assignment Title: Final Project Part I - Hong Kong Computer Society (HKCS) Website Rebuild
-   File Description: Page 7 of 8 - Refined FAQ Page (faq.php) using Bootstrap 5 Accordion
-   Contributor for Content & Refinement: JIEYI WANG (s2553127)
+   Assignment Title: Final Project Part I - HKCS Website Rebuild
+   File Description: Page 7 of 8 - Cyberpunk Geek Theme FAQ Page (faq.php)
+   Theme Design & Style Contributor: JIEYI WANG (s2553127)
    ========================================================================= */
 
 $pageTitle = "Frequently Asked Questions (FAQ) | Hong Kong Computer Society (HKCS)";
 require_once __DIR__ . '/includes/header.php';
 ?>
 
-<!-- Start of Sub-Page Grey Title Banner: Matches official HKCS light-grey inner page header -->
-<section class="py-4" style="background-color: #e2e2e2;">
-    <div class="container">
-        <h1 class="h3 fw-normal mb-0 text-dark">Frequently Asked Questions (FAQ)</h1>
-    </div>
-</section>
-<!-- End of Sub-Page Grey Title Banner -->
+<!-- Neon Glow Custom Styling -->
+<style>
+    .faq-container {
+        background-color: #0A0F1D;
+        color: #F8FAFC;
+        border-radius: 16px;
+        border: 1px solid rgba(0, 210, 255, 0.2);
+    }
+    .accordion-item {
+        background: rgba(16, 24, 48, 0.75) !important;
+        border: 1px solid rgba(0, 210, 255, 0.15) !important;
+        margin-bottom: 12px;
+        border-radius: 8px !important;
+    }
+    .accordion-button {
+        background: transparent !important;
+        color: #F8FAFC !important;
+        font-weight: bold;
+    }
+    .accordion-button:not(.collapsed) {
+        color: #FF6B00 !important; /* Neon Orange active state */
+        text-shadow: 0 0 10px rgba(255, 107, 0, 0.4);
+    }
+    .accordion-body {
+        background-color: rgba(6, 10, 23, 0.5);
+        color: #94A3B8;
+    }
+    .text-neon-cyan {
+        color: #00D2FF;
+        text-shadow: 0 0 8px rgba(0, 210, 255, 0.4);
+    }
+    .text-neon-orange {
+        color: #FF6B00;
+        text-shadow: 0 0 8px rgba(255, 107, 0, 0.4);
+    }
+</style>
 
-<!-- Start of FAQ Accordion Section: Structured Q&A for Membership, iAM Smart, Events, and Account Support -->
-<section class="py-5 bg-white">
-    <div class="container">
+<!-- Start of FAQ Section -->
+<section class="py-5" style="background-image: radial-gradient(circle at 50% 30%, #131E3D 0%, #0A0F1D 70%); min-height: 80vh;">
+    <div class="container py-4">
         <div class="row justify-content-center">
-            <div class="col-lg-9">
-                <div class="mb-4">
-                    <h2 class="h5 fw-bold text-dark mb-2">Membership, Events &amp; Portal Support</h2>
-                    <p class="text-secondary small">Find quick answers to common questions regarding HKCT Computer Society student privileges, Github collaboration, and event registration. (Refined by JIEYI WANG)</p>
+            <div class="col-lg-9 faq-container p-5 shadow-lg">
+                
+                <div class="mb-5 text-center">
+                    <span class="badge rounded-pill px-3 py-2 mb-3" style="background: rgba(255,107,0,0.15); color: #FF6B00; border: 1px solid #FF6B00;">SYSTEM FAQ</span>
+                    <h2 class="h1 fw-bold text-white mb-2">Frequently Asked Questions</h2>
+                    <p class="text-muted">Explore the database for student privileges, GitHub collaboration, and event info. <span class="text-neon-cyan">(Optimized by JIEYI WANG)</span></p>
                 </div>
 
-                <!-- Official Bootstrap 5 Accordion Component -->
+                <!-- Custom Styled Accordion -->
                 <div class="accordion" id="hkcsFaqAccordion">
                     
-                    <!-- FAQ Item 1: Who can join? -->
+                    <!-- FAQ 1 -->
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="faqHeadingOne">
-                            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="true" aria-controls="faqCollapseOne">
-                                1. Who is eligible to join the HKCT Computer Society?
+                            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne">
+                                <i class="bi bi-shield-check text-neon-orange me-2"></i> 1. Who is eligible for FREE HKCS Student Membership?
                             </button>
                         </h2>
-                        <div id="faqCollapseOne" class="accordion-collapse collapse show" aria-labelledby="faqHeadingOne" data-bs-parent="#hkcsFaqAccordion">
-                            <div class="accordion-body small text-secondary" style="line-height: 1.7;">
-                                All full-time and part-time HKCT students, especially those enrolled in Information Technology, Web Development, or Computer Science courses, are welcome to join us. Non-IT students who are passionate about learning coding, AI, and cybersecurity can also register as general student members!
+                        <div id="faqCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#hkcsFaqAccordion">
+                            <div class="accordion-body" style="line-height: 1.8;">
+                                All full-time students enrolled in IT, Web Development, or Computer Science courses are welcome to register as student members. You can apply directly on our registration channel.
                             </div>
                         </div>
                     </div>
 
-                    <!-- FAQ Item 2: Fee? -->
+                    <!-- FAQ 2 -->
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="faqHeadingTwo">
-                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
-                                2. Is there a membership fee for joining?
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo">
+                                <i class="bi bi-git text-neon-cyan me-2"></i> 2. How do we collaborate on projects using GitHub?
                             </button>
                         </h2>
-                        <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#hkcsFaqAccordion">
-                            <div class="accordion-body small text-secondary" style="line-height: 1.7;">
-                                No! Registration and membership for the <strong>HKCT Computer Society</strong> are completely 100% free of charge for active students. All our programming bootcamps and sharing sessions are fully sponsored.
+                        <div id="faqCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#hkcsFaqAccordion">
+                            <div class="accordion-body" style="line-height: 1.8;">
+                                We use GitHub for collaborative programming. Each student modifies their assigned pages (like FAQ & Contact) and pushes code directly to show individual commit history.
                             </div>
                         </div>
                     </div>
 
-                    <!-- FAQ Item 3: GitHub & Collaboration -->
+                    <!-- FAQ 3 -->
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="faqHeadingThree">
-                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
-                                3. How do we collaborate on projects using GitHub?
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree">
+                                <i class="bi bi-clock text-neon-orange me-2"></i> 3. How are Continuing Professional Development (CPD) hours recorded?
                             </button>
                         </h2>
-                        <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#hkcsFaqAccordion">
-                            <div class="accordion-body small text-secondary" style="line-height: 1.7;">
-                                We utilize GitHub as our primary version control platform. Each team member is responsible for their assigned pages (such as FAQ and Contact pages). All code changes must be committed and pushed to the official repository. For details, please check our collaborative guidelines on the portal.
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ Item 4: CPD Hours -->
-                    <div class="accordion-item">
-                        <h2 class="accordion-header" id="faqHeadingFour">
-                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
-                                4. How are Continuing Professional Development (CPD) hours recorded?
-                            </button>
-                        </h2>
-                        <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqHeadingFour" data-bs-parent="#hkcsFaqAccordion">
-                            <div class="accordion-body small text-secondary" style="line-height: 1.7;">
-                                When you register and check in at eligible HKCS seminars, summits, or Specialist Group workshops listed on our <a href="events.php" class="fw-bold text-decoration-none" style="color: #10069f;">Events &amp; Programmes Page</a>, your attendance is automatically logged into your annual CPD transcript.
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ Item 5: Forget Password -->
-                    <div class="accordion-item">
-                        <h2 class="accordion-header" id="faqHeadingFive">
-                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFive" aria-expanded="false" aria-controls="faqCollapseFive">
-                                5. What should I do if I encounter technical issues with my portal account?
-                            </button>
-                        </h2>
-                        <div id="faqCollapseFive" class="accordion-collapse collapse" aria-labelledby="faqHeadingFive" data-bs-parent="#hkcsFaqAccordion">
-                            <div class="accordion-body small text-secondary" style="line-height: 1.7;">
-                                If you encounter any issues logging in or registering, please navigate directly to our <a href="contact.php" class="fw-bold text-decoration-none" style="color: #10069f;">Contact Us</a> page and submit your query. Our administrative team will get in touch with you to assist.
+                        <div id="faqCollapseThree" class="accordion-collapse collapse" data-bs-parent="#hkcsFaqAccordion">
+                            <div class="accordion-body" style="line-height: 1.8;">
+                                Attendances are automatically logged into your annual CPD transcript when you check in at any official IT seminars or workshops.
                             </div>
                         </div>
                     </div>
 
                 </div>
 
-                <!-- Support Callout Box linking to Contact Page -->
-                <div class="mt-5 p-4 border bg-light d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <!-- Callout support box -->
+                <div class="mt-5 p-4 rounded d-flex flex-wrap justify-content-between align-items-center gap-3" style="background: rgba(0, 210, 255, 0.05); border: 1px solid rgba(0, 210, 255, 0.15);">
                     <div>
-                        <h5 class="h6 fw-bold text-dark mb-1">Still have questions?</h5>
-                        <p class="small text-muted mb-0">Our Secretariat team is happy to assist with your student membership or event inquiries.</p>
+                        <h5 class="h6 fw-bold text-white mb-1">Encountering system errors?</h5>
+                        <p class="small text-muted mb-0">Our support team is online 24/7 to resolve portal account and registration problems.</p>
                     </div>
-                    <a href="contact.php" class="btn btn-primary rounded-0 px-4" style="background-color: #10069f; border-color: #10069f;">Contact Secretariat</a>
+                    <a href="contact.php" class="btn btn-outline-info px-4">Contact Admin</a>
                 </div>
+
             </div>
         </div>
     </div>
 </section>
-<!-- End of FAQ Accordion Section -->
 
 <?php
 require_once __DIR__ . '/includes/footer.php';
