@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<events>
+    <event>
+        <id>1</id>
+        <badge>Award</badge>
+        <category>award</category>
+        <title>HKICTA 2026: Smart Business Award</title>
+        <date>2026-12-10 | 14:00 - 17:30</date>
+        <venue>Hong Kong Convention and Exhibition Centre (HKCEC)</venue>
+        <cpd>3.0 CPD Hours</cpd>
+        <fee>Free for HKCS Members</fee>
+        <image>assets/img/banner-corp-member.jpg</image>
+        <desc>We welcome entries from Financial Services, Logistics, Retail, and Smart Trade business areas across Hong Kong.</desc>
+    </event>
+    <event>
+        <id>2</id>
+        <badge>Cybersecurity</badge>
+        <category>cybersecurity</category>
+        <title>HKCS Cybersecurity &amp; AI Summit 2026</title>
+        <date>2026-12-18 | 09:30 - 17:00</date>
+        <venue>Cyberport Conference &amp; Exhibition Centre, Pok Fu Lam</venue>
+        <cpd>6.0 CPD Hours</cpd>
+        <fee>HK$200 (Free for Student Members)</fee>
+        <image>assets/img/banner-ciso-board.jpg</image>
+        <desc>Bringing together Chief Information Security Officers (CISOs) and AI experts to discuss zero-trust architecture and threat intelligence.</desc>
+    </event>
+    <event>
+        <id>3</id>
+        <badge>Digital Identity</badge>
+        <category>conference</category>
+        <title>iAM Smart Digital Membership Onboarding Workshop</title>
+        <date>2027-01-08 | 15:00 - 17:00</date>
+        <venue>HKCS Secretariat Training Room, TST East</venue>
+        <cpd>2.0 CPD Hours</cpd>
+        <fee>Free for All Members</fee>
+        <image>assets/img/banner-iam-smart.jpg</image>
+        <desc>Learn how to activate your HKCS Digital Membership Card via iAM Smart for seamless event check-in and CPD tracking.</desc>
+    </event>
+    <event>
+        <id>4</id>
+        <badge>Publication</badge>
+        <category>conference</category>
+        <title>HKCS Annual Thought Leadership Symposium</title>
+        <date>2027-01-22 | 14:00 - 18:00</date>
+        <venue>Hong Kong Science Park (HKSTP), Sha Tin</venue>
+        <cpd>3.5 CPD Hours</cpd>
+        <fee>HK$150 (Free for Student Members)</fee>
+        <image>assets/img/banner-ebook-2025.jpg</image>
+        <desc>Authors of the HKCS Collection of Articles share insights on FinTech, Smart City infrastructure, and Cloud governance.</desc>
+    </event>
+    <event>
+        <id>5</id>
+        <badge>Student Career</badge>
+        <category>student</category>
+        <title>ICT Young Talent &amp; Cybersecurity Career Fair</title>
+        <date>2027-02-05 | 10:00 - 17:00</date>
+        <venue>Kowloonbay International Trade &amp; Exhibition Centre</venue>
+        <cpd>4.0 CPD Hours</cpd>
+        <fee>Free Admission for Full-Time Students</fee>
+        <image>assets/img/banner-student-promo.jpg</image>
+        <desc>Connect directly with top Hong Kong ICT employers, explore internship opportunities, and join mock technical interviews.</desc>
+    </event>
+    <event>
+        <id>6</id>
+        <badge>Governance</badge>
+        <category>cybersecurity</category>
+        <title>CISO Board Briefing: Compliance &amp; Data Privacy</title>
+        <date>2027-02-19 | 16:00 - 18:30</date>
+        <venue>Harbour Crystal Centre, Tsim Sha Tsui East</venue>
+        <cpd>2.5 CPD Hours</cpd>
+        <fee>HK$100 (Free for CISO Board &amp; Student Members)</fee>
+        <image>assets/img/banner-ciso-board.jpg</image>
+        <desc>Executive briefing on cross-border data compliance, PDPO guidelines, and critical infrastructure protection.</desc>
+    </event>
+</events>
