@@ -1,0 +1,10 @@
+﻿# Local / generated files
+storage/logs/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
