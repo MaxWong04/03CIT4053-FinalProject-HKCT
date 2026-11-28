@@ -722,3 +722,89 @@ ul {
     .hkcs-intro__title { font-size: 22px; }
     .hkcs-intro__text { font-size: 14.5px; line-height: 1.8; text-align: left; }
 }
+
+/* ===== Upcoming Events：三塊全寬圖片面板 ===== */
+.hkcs-events-strip {
+    display: flex;
+    flex-wrap: wrap;
+    background: #0c0c1e;
+}
+
+.hkcs-event-panel {
+    position: relative;
+    flex: 1 1 33.3333%;
+    min-height: 268px;
+    padding: 26px 30px;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+/* 背景單獨一層，才能只模糊圖片、不模糊文字 */
+.hkcs-event-panel__bg {
+    position: absolute;
+    inset: -14px;
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px) brightness(.45);
+    z-index: 0;
+}
+
+.hkcs-event-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 8, 30, .35);
+    z-index: 0;
+}
+
+.hkcs-event-panel > h2,
+.hkcs-event-panel > h3,
+.hkcs-event-panel > p,
+.hkcs-event-panel > .hkcs-event-panel__btn {
+    position: relative;
+    z-index: 1;
+}
+
+.hkcs-event-panel h2,
+.hkcs-event-panel h3 {
+    color: #ffffff;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0 0 8px;
+}
+
+.hkcs-event-panel h2 { font-size: 1.3rem; }
+.hkcs-event-panel h3 { font-size: 1.12rem; }
+
+.hkcs-event-panel p {
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, .82);
+    margin: 0 0 16px;
+}
+
+.hkcs-event-panel__btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #10069f;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+}
+
+.hkcs-event-panel__btn:hover {
+    background: #0b0470;
+    color: #ffffff;
+}
+
+@media (max-width: 767px) {
+    .hkcs-event-panel {
+        flex: 1 1 100%;
+        min-height: 220px;
+        padding: 22px 20px;
+    }
+}

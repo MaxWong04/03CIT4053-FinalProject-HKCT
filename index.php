@@ -73,30 +73,25 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- 即將舉行活動區塊 | Upcoming Events Section -->
-<section class="events-section">
-    <div class="container">
-        <div class="section-title-wrap">
-            <h2>Upcoming Events</h2>
-            <p>Find out more about our upcoming events and supporting initiatives</p>
-        </div>
-        <?php if (!empty($upcomingEvents)): ?>
-            <div class="events-grid">
-                <?php foreach ($upcomingEvents as $event): ?>
-                    <?php
-                    /* 詳情頁連結：資料若未指定 link，就用 id 產生，避免 undefined key */
-                    $eventLink = $event['link'] ?? ('event-detail.php?id=' . (int)($event['id'] ?? 0));
-                    ?>
-                    <article class="event-card">
-                        <span class="event-badge"><?php echo htmlspecialchars($event['badge'] ?? 'Event', ENT_QUOTES, 'UTF-8'); ?></span>
-                        <h3><?php echo htmlspecialchars($event['title'], ENT_QUOTES, 'UTF-8'); ?></h3>
-                        <p><?php echo htmlspecialchars($event['desc'], ENT_QUOTES, 'UTF-8'); ?></p>
-                        <a href="<?php echo htmlspecialchars($eventLink, ENT_QUOTES, 'UTF-8'); ?>" class="btn-event-more">Read More <i class="fas fa-arrow-right"></i></a>
-                    </article>
-                <?php endforeach; ?>
-            </div>
-        <?php endif; ?>
+<!-- 即将举行活动区块 | Upcoming Events Section:三块全款图片面板 -->
+<?php $featuredEvents = array_slice($upcomingEvents, 0, 2); ?>
+<section class="hkcs-events-strip">
+    <div class="hkcs-event-panel">
+        <span class="hkcs-event-panel__bg" style="background-image:url("assets/img/banner-corp-member.jpg");"></span>
+        <h2>Upcoming Events</h2>
+        <p>Find out more about our upcoming events and supporting events.</p>
+        <a href="events.php" class="hkcs-event-panel__btn">More Details</a>
     </div>
+
+    <?php foreach ($featuredEvents as $event): ?>
+        <div class="hkcs-event-panel">
+            <span class="hkcs-event-panel__bg"
+                    style="background-image:url('<?php echo htmlspecialchars($event['image'], ENT_QUOTES, 'UTF-8'); ?>');"></span>
+                    <h3><?php echo htmlspecialchars($event['title'], ENT_QUOTES, 'UTF-8'); ?></h3>
+                    <p><?php echo htmlspecialchars($event['desc'], ENT_QUOTES, 'UTF-8'); ?></p>
+                    <a href="event-detail.php?id=<?php echo (int)$event['id']; ?>" class="hkcs-event-panel__btn">More Details</a>
+        </div>
+    <?php endforeach; ?>
 </section>
 
 <!-- 功能單位區塊 | Functional Units Section -->
