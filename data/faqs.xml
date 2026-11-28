@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<faqs>
+  <faq>
+    <id>1</id>
+    <question>Who is eligible for FREE HKCS Student Membership?</question>
+    <answer>All full-time students enrolled in Higher Diploma, Associate Degree, or Undergraduate programmes in Information Technology, Computer Science, Cybersecurity, or related disciplines at recognized Hong Kong tertiary institutions are eligible for &lt;strong&gt;FREE Student Membership&lt;/strong&gt;. You can submit your application directly on our &lt;a href="register.php" class="fw-bold text-decoration-none" style="color: #10069f;"&gt;Membership Registration Page&lt;/a&gt;.</answer>
+  </faq>
+  <faq>
+    <id>2</id>
+    <question>How do I activate my HKCS Digital Membership Card on iAM Smart?</question>
+    <answer>Once your membership application is approved, log in to the &lt;a href="login.php" class="fw-bold text-decoration-none" style="color: #10069f;"&gt;HKCS Member Portal&lt;/a&gt; and navigate to "Digital Membership Card". Follow the on-screen QR authentication prompt to bind your membership credential with your Hong Kong Government &lt;strong&gt;iAM Smart&lt;/strong&gt; mobile app.</answer>
+  </faq>
+  <faq>
+    <id>3</id>
+    <question>What is the difference between Associate Member and Full Member?</question>
+    <answer>&lt;strong&gt;Associate Membership&lt;/strong&gt; is designed for recent ICT graduates and early-career professionals entering the industry. &lt;strong&gt;Full Membership (MHKCS)&lt;/strong&gt; is awarded to experienced practitioners holding recognized academic qualifications and relevant professional experience in computing, cybersecurity, or IT management.</answer>
+  </faq>
+  <faq>
+    <id>4</id>
+    <question>How are Continuing Professional Development (CPD) hours recorded?</question>
+    <answer>When you register and check in at eligible HKCS seminars, summits, or Specialist Group workshops listed on our &lt;a href="events.php" class="fw-bold text-decoration-none" style="color: #10069f;"&gt;Events &amp;amp; Programmes Page&lt;/a&gt;, your attendance is automatically logged into your annual CPD transcript.</answer>
+  </faq>
+  <faq>
+    <id>5</id>
+    <question>What should I do if I forget my Member Portal password?</question>
+    <answer>Visit our &lt;a href="forget-password.php" class="fw-bold text-decoration-none" style="color: #10069f;"&gt;Password Recovery Page&lt;/a&gt; and enter your registered email address. A secure password reset link will be sent to your inbox within a few minutes.</answer>
+  </faq>
+</faqs>
