@@ -1,10 +1,17 @@
-﻿# Local / generated files
+﻿# XAMPP / editor leftovers that are not part of the project
+dashboard/
+gmail_demo/
+xampp/
+webalizer/
+assets/fonts/
+applications.html
+bitnami.css
+text.php
+favicon.ico
+*.zip
 storage/logs/
 *.log
-*.zip
 .DS_Store
 Thumbs.db
-
-# Editor
 .vscode/
 .idea/
